@@ -1,3 +1,4 @@
+
 const perguntas = [
   {
     q: "Qual cuidado o material recomenda ao instalar os LEDs do painel frontal em comparação aos botões?",
@@ -12,8 +13,8 @@ const perguntas = [
   {
     q: "Se o conector de áudio do gabinete tiver dois plugues ('HD AUDIO' e 'AC'97'), qual deve ser utilizado?",
     opcoes: [
-      "O conector rotulado 'HD AUDIO', ignorando o 'AC'97'",
-      "O conector rotulado 'AC'97', ignorando o 'HD AUDIO'",
+      "O conector rotulado HD AUDIO, ignorando o AC'97",
+      "O conector rotulado AC'97, ignorando o HD AUDIO",
       "Ligar os dois ao mesmo tempo no mesmo pino"
     ],
     certa: 0,
