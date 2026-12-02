@@ -1,4 +1,4 @@
-
+  
 const perguntas = [
   {
     q: "Qual cuidado o material recomenda ao instalar os LEDs do painel frontal em comparação aos botões?",
